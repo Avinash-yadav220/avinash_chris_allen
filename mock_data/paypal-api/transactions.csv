@@ -1,0 +1,21 @@
+transaction_id,customer_id,amount,currency,status,created,description
+TXN-0001,CUST-001,45.00,USD,completed,2026-09-10T08:15:00Z,Dinner split with Brian
+TXN-0002,CUST-002,120.00,USD,completed,2026-09-12T14:20:00Z,Koa Kai annual dues
+TXN-0003,CUST-003,65.00,USD,completed,2026-09-15T09:30:00Z,Wine club contribution
+TXN-0004,CUST-004,30.00,USD,completed,2026-09-18T18:45:00Z,Gas split for inter-island trip
+TXN-0005,CUST-001,85.00,USD,completed,2026-09-20T11:10:00Z,Rigging supplies share
+TXN-0006,CUST-005,200.00,USD,completed,2026-09-22T10:00:00Z,Therapy copay batch
+TXN-0007,CUST-006,55.00,USD,completed,2026-09-25T16:20:00Z,Birthday gift contribution for Sarah
+TXN-0008,CUST-002,140.00,USD,completed,2026-09-28T07:05:00Z,Outrigger repair fund
+TXN-0009,CUST-003,90.00,USD,completed,2026-09-29T12:30:00Z,Oenophile Circle tasting fees
+TXN-0010,CUST-007,40.00,USD,completed,2026-09-30T19:15:00Z,Post-paddle breakfast split
+TXN-0011,CUST-008,110.00,USD,completed,2026-08-05T08:10:00Z,Race entry fee Queen Liliuokalani
+TXN-0012,CUST-001,35.00,USD,completed,2026-08-10T14:45:00Z,Lunch with Brian
+TXN-0013,CUST-009,75.00,USD,completed,2026-08-15T09:20:00Z,Plumeria Gardens flowers
+TXN-0014,CUST-002,150.00,USD,completed,2026-08-20T11:30:00Z,Canoe trailer maintenance split
+TXN-0015,CUST-004,25.00,USD,completed,2026-08-25T18:00:00Z,Coffee beans order
+TXN-0016,CUST-005,200.00,USD,completed,2026-08-28T10:15:00Z,Therapy copay batch
+TXN-0017,CUST-006,60.00,USD,completed,2026-08-30T16:40:00Z,Baby clothes for Hana
+TXN-0018,CUST-007,45.00,USD,completed,2026-09-02T07:50:00Z,Breakfast split Mike
+TXN-0019,CUST-003,95.00,USD,completed,2026-09-05T12:10:00Z,Pinot Noir case split
+TXN-0020,CUST-008,120.00,USD,completed,2026-09-08T19:30:00Z,Race entry fee Duke Kahanamoku

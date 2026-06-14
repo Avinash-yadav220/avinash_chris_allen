@@ -1,0 +1,22 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+VEN-0001,Oahu Outrigger Supply,Oahu Outrigger Supply LLC,sales@oahuoutriggersupply.com,808-555-1022,442 Kuamoo St,Honolulu,HI,96815,0.00,true,OOS-1002,false
+VEN-0002,Island Fresh Produce,Island Fresh Inc,billing@islandfresh.com,808-555-3411,1200 Ala Moana Blvd,Honolulu,HI,96814,240.50,true,IFP-9921,false
+VEN-0003,Pacific Marine Maintenance,Pacific Marine Co,service@pacificmarine.com,808-555-7741,88 Sand Island Access Rd,Honolulu,HI,96819,1200.00,true,PMM-4011,true
+VEN-0004,Kailua Hardware,Kailua Hardware Store,info@kailuahw.com,808-555-8812,600 Kailua Rd,Kailua,HI,96734,45.20,true,KH-3012,false
+VEN-0005,Aloha Print Shop,Aloha Prints LLC,orders@alohaprints.com,808-555-0911,1010 South King St,Honolulu,HI,96814,0.00,true,APS-0911,false
+VEN-0006,Honolulu Catering Co,HNL Catering,invoices@hnlcatering.com,808-555-6612,1400 Kapiolani Blvd,Honolulu,HI,96814,850.00,true,HCC-8821,false
+VEN-0007,Windward Property Services,Windward PS LLC,admin@windwardps.com,808-555-3321,22 Hekili St,Kailua,HI,96734,0.00,false,WPS-2210,true
+VEN-0008,Makai Boat Repairs,Makai Repairs,shop@makaiboat.com,808-555-4519,55 Ala Wai Blvd,Honolulu,HI,96815,310.00,true,MBR-1140,true
+VEN-0009,Diamond Head Landscaping,DH Landscaping,billing@dhlandscaping.com,808-555-8819,3000 Diamond Head Rd,Honolulu,HI,96815,400.00,true,DHL-0091,true
+VEN-0010,Koa Kai Club Dues,Koa Kai OCC,treasurer@koakai.org,808-555-1100,100 Ala Moana Blvd,Honolulu,HI,96814,150.00,true,KK-0010,false
+VEN-0011,Plumeria Gardens Senior Living,Plumeria Gardens,billing@plumeriagardens.com,808-555-2050,400 Kuulei Rd,Kailua,HI,96734,1400.00,true,PG-0044,false
+VEN-0012,Dr. Mark Sullivan,Mark Sullivan Therapy,billing@sullivantherapy.com,808-555-5580,1100 Ward Ave,Honolulu,HI,96814,200.00,true,DMS-1011,true
+VEN-0013,Queen's Pointe Medical Center,Queens Pointe,billing@queenspointe.com,808-555-1400,1301 Punchbowl St,Honolulu,HI,96813,0.00,true,QP-5012,false
+VEN-0014,Ono Icy Shave Ice,Ono Icy,hello@onoicy.com,808-555-4422,300 Kailua Rd,Kailua,HI,96734,12.50,true,OI-3311,false
+VEN-0015,Tideline Creative,Tideline Creative Agency,ar@tideline.com,808-555-9912,800 South St,Honolulu,HI,96813,0.00,true,TC-4411,false
+VEN-0016,BridgePoint Systems,BridgePoint Inc,billing@bridgepoint.com,206-555-0199,1000 4th Ave,Seattle,WA,98104,0.00,true,BP-7712,false
+VEN-0017,Oenophile Circle,Oenophile Circle Club,dues@oenophilecircle.com,808-555-8833,2000 Kalakaua Ave,Honolulu,HI,96815,350.00,true,OC-6612,false
+VEN-0018,Hawaiian Electric,HECO,billing@heco.com,808-555-1000,900 Richards St,Honolulu,HI,96813,240.00,true,HE-1001,false
+VEN-0019,Board of Water Supply,BWS,billing@bws.com,808-555-2000,630 South Beretania St,Honolulu,HI,96843,85.00,true,BW-2001,false
+VEN-0020,Lexus Financial Services,LFS,billing@lexusfinancial.com,800-555-3000,PO Box 1000,Torrance,CA,90505,520.00,true,LF-3001,false
+VEN-0021,Fidelity Investments,Fidelity,contributions@fidelity.com,800-555-4000,PO Box 2000,Cincinnati,OH,45277,500.00,true,FI-4001,false

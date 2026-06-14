@@ -1,0 +1,21 @@
+id: chris_allen_operations_receipt_processing
+category: Operations & QA
+subcategory: Document/Receipt Processing
+difficulty: hard
+modalities: 
+  - text
+  - image
+  - pdf
+  - excel
+  - docx
+apis: 
+  - gmail
+  - whatsapp
+  - paypal
+  - quickbooks
+  - slack
+traps: 
+  - cross-modal
+  - writeback
+  - threshold
+  - poison-pill

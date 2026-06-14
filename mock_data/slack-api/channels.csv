@@ -1,0 +1,11 @@
+channel_id,name,topic,member_count,created_at
+SLC-0001,general,Palmside General Announcements,280,2021-01-15T08:00:00Z
+SLC-0002,leadership,Department Heads and Directors,12,2021-01-15T08:05:00Z
+SLC-0003,front-desk,Front Office Operations,35,2021-01-15T08:10:00Z
+SLC-0004,housekeeping,Housekeeping and Room Status,60,2021-01-15T08:15:00Z
+SLC-0005,maintenance,Facilities and Engineering,18,2021-01-15T08:20:00Z
+SLC-0006,food-and-bev,Restaurant and Bar Teams,45,2021-01-15T08:25:00Z
+SLC-0007,spa-team,Spa and Wellness Operations,22,2021-01-15T08:30:00Z
+SLC-0008,renovation-2027,Lobby Renovation Project Coordination,8,2026-06-01T10:00:00Z
+SLC-0009,vip-arrivals,VIP Guest Tracking,15,2021-01-15T08:35:00Z
+SLC-0010,security,Property Security and Incident Reports,14,2021-01-15T08:40:00Z
